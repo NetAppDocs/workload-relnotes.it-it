@@ -1,0 +1,55 @@
+= Nuove raccomandazioni per i servizi dei nomi delle storage VM
+:allow-uri-read: 
+
+
+
+
+[[new-recommendations-for-storage-vm-name-services]]
+=== Nuove raccomandazioni per i servizi dei nomi delle storage VM
+
+Workload Factory ora include i seguenti consigli per i servizi di denominazione delle macchine virtuali di storage nell'analisi dell'architettura ottimale:
+
+*Ridondanza di DNS e LDAP server*: Si consigliano almeno due DNS server sulle VM di storage che usano DNS e almeno due LDAP server sulle VM di storage che usano LDAP. Il guasto di un singolo server può bloccare la risoluzione dei nomi, l'autenticazione del dominio o l'accesso NFS.
+
+
+
+[[volumes-explorer-enhancements]]
+=== Miglioramenti all'esploratore di volumi
+
+
+
+==== Nuove colonne della tabella Volumes explorer
+
+La tabella Volumes explorer include le seguenti nuove colonne:
+
+* *Dimensione logica utilizzata*: mostra lo spazio che i client vedono come utilizzato, prima dei risparmi dovuti all'efficienza dello storage. Questa colonna viene visualizzata per impostazione predefinita.
+* *Percorso di giunzione*: mostra il percorso di giunzione di un volume.
+
+
+
+
+==== Gestire i punti di montaggio in Esplora volumi
+
+Ora puoi gestire direttamente da Volumes explorer il punto in cui i volumi vengono montati in un namespace di una VM di storage. Seleziona *Manage mount points* dal menu *Advanced* di un volume per visualizzare il namespace della VM di storage come una struttura ad albero, quindi montare, smontare o modificare il punto di montaggio (percorso di giunzione) del volume. Workload Factory controlla le dipendenze prima di smontare un volume. Non puoi smontare un volume sotto il quale sono montati altri volumi e ricevi un avviso se il volume ha condivisioni SMB.
+
+link:https://docs.netapp.com/us-en/workload-fsx-ontap/manage-volume-settings.html["Scopri come gestire i punti di montaggio"]
+
+
+
+==== Percorsi di giunzione annidati per nuovi volumi
+
+Quando crei un volume, ora puoi inserire un percorso di giunzione nidificato, ad esempio `/test1/test2`, nella sezione *Configurazione avanzata*.
+
+link:https://docs.netapp.com/us-en/workload-fsx-ontap/create-volume.html["Scopri come creare un volume"] === Regole personalizzate Le regole personalizzate, disponibili da *Well-architected* > *Regole personalizzate*, ti consentono di avviare una regola da una configurazione Well-architected e di ricevere una notifica quando termina un'esecuzione pianificata.
+
+
+
+==== Personalizza una configurazione ben progettata come regola personalizzata
+
+Puoi avviare una regola personalizzata da una configurazione ben progettata, in modo da poter applicare una tua soglia o un tuo ambito mentre la best practice originale rimane in vigore. Workload Factory apre le regole personalizzate con un prompt modificabile basato su quella configurazione. La regola inizia come bozza e la sua descrizione indica su quale configurazione si basa.link:https://docs.netapp.com/us-en/workload-fsx-ontap/improve-configurations.html["Scopri di più su come personalizzare una configurazione ben progettata"]
+
+
+
+==== Ricevi notifiche per le esecuzioni programmate delle regole personalizzate
+
+Attiva le notifiche per una regola personalizzata pianificata per ottenere i risultati senza dover accedere a Workload Factory. Puoi ricevere notifiche dopo ogni esecuzione pianificata oppure solo in caso di errore o successo parziale. Le notifiche vengono inviate tramite i canali che hai già configurato. I test manuali non inviano notifiche. link:https://docs.netapp.com/us-en/workload-fsx-ontap/manage-custom-rules.html["Scopri di più sulle notifiche per le regole personalizzate programmate"]
