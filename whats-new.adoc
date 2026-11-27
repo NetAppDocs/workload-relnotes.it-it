@@ -15,6 +15,32 @@ Scopri le modifiche più recenti apportate ai carichi di lavoro che fanno parte 
 
 
 
+[[26-november-2026]]
+== 26 novembre 2026
+
+
+
+[[setup-and-administration]]
+=== Installazione e amministrazione
+
+
+
+==== Modifica il titolo e la descrizione di una dashboard personalizzata
+
+Puoi modificare il titolo e la descrizione di una dashboard personalizzata dal catalogo delle dashboard o dalla vista dalla dashboard per mantenerli accurati man mano che la dashboard cambia. Entrambi i campi sono obbligatori e due dashboard possono avere lo stesso titolo.
+
+link:https://docs.netapp.com/us-en/workload-setup-admin/manage-custom-dashboards.html["Scopri come gestire dashboard personalizzate"]
+
+
+
+==== Associa più file system FSx for ONTAP a un collegamento
+
+Ora puoi associare più file system FSx for ONTAP a un collegamento nuovo o esistente in un unico flusso di lavoro, invece di ripetere l'associazione per ogni file system. Puoi autenticare il collegamento inserendo le credenziali ONTAP per ogni file system oppure applicando le stesse credenziali a più file system.
+
+link:https://docs.netapp.com/us-en/workload-setup-admin/create-link.html["Scopri come associare un collegamento ai file system FSx for ONTAP"]
+
+
+
 [[02-november-2026]]
 == 02 novembre 2026
 

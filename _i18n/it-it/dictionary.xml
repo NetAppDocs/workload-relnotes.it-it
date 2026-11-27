@@ -33,11 +33,8 @@
   <block id="2bc4b4a88d694b207aacb90573eb4b7f" category="doc">Carichi di lavoro EDA</block>
   <block id="48dc51848c127d267cdd7ab1bcd0fe5e" category="inline-link-macro">Scopri come gestire le funzionalità di intelligenza artificiale</block>
   <block id="8d20116cd01bc3ce31dae628497af0dc" category="paragraph"><block ref="8d20116cd01bc3ce31dae628497af0dc" category="inline-link-macro-rx"></block></block>
-  <block id="9b988decb4830a521f8e1487584f0385" category="doc">Azioni sui volumi disponibili in Volumes explorer</block>
-  <block id="a0c01b4b61e4e5c8542aca4694a620d6" category="paragraph">Tutte le azioni sui volumi sono disponibili direttamente da Volumes explorer per uno o più volumi. Questo rende più veloce eseguire operazioni a livello di volume. Le azioni sui volumi includono la modifica delle impostazioni del volume, la gestione degli snapshot e altre attività sui volumi senza uscire da Volumes explorer. Puoi anche accedere a queste azioni dalla scheda Volumes nella panoramica del file system FSx for ONTAP.</block>
   <block id="aeb31c9f8c311597856b129ab948b4e6" category="inline-link">NetApp Workload Factory</block>
   <block id="55f7843f27571db97da76bdf68a76d22" category="paragraph"><block ref="55f7843f27571db97da76bdf68a76d22" category="inline-link-rx"></block></block>
-  <block id="7ade7e78371066efd6d4e823d8da1fd8" category="section-title">11 agosto 2026</block>
   <block id="8d8c52a0c2cdf249c1bf6acdbd825469" category="doc">Nuova esperienza di onboarding per credenziali e link</block>
   <block id="4f9abf683fceb68d04e55eccea1aef30" category="paragraph">Workload Factory migliora l'esperienza di onboarding per le credenziali e i link, semplificando l'avvio. Dopo che hai creato il tuo account ed effettuato l'accesso, seleziona *Inizia* in qualsiasi riquadro workload, ad esempio *Storage*, e la pagina successiva ti guida passo passo nel processo di configurazione.</block>
   <block id="1641126472d40ab162e3acf05ac611ba" category="section-title">30 agosto 2026</block>
@@ -213,7 +210,6 @@
   <block id="9312a185b7f4389cd2dc1b61172e5f20" category="paragraph">Il diagramma che mostra i gruppi di initiator per i dispositivi a blocchi nella pagina Manage Client Access ora include più dettagli sugli host. Quando passi il mouse su un host nel diagramma, vengono visualizzati i dettagli dell'host, tra cui host name, instance ID, tipo di workload, regione e iSCSI Qualified Name (IQN).</block>
   <block id="6ea6cb3b2f3b5abc021a1f0e4229c7fc" category="inline-link-macro">Configura le notifiche nella console di Workload Factory</block>
   <block id="a518b4e2bba0d0ce3d0ecdc772d503ed" category="paragraph"><block ref="a518b4e2bba0d0ce3d0ecdc772d503ed" category="inline-link-macro-rx"></block></block>
-  <block id="41d8c250ba5deffd33a0d05e7f94eaf4" category="paragraph">Tutta la documentazione relativa ai collegamenti è ora inclusa nella documentazione di configurazione e amministrazione di Workload Factory. Puoi comunque fare riferimento alla <block ref="25b81a757714a127c9c382013e960ce5" category="inline-link-macro-rx"></block>documentazione di Workload Factory FSx for ONTAP e trovare i collegamenti alle pagine pertinenti nella documentazione di configurazione e amministrazione.</block>
   <block id="40a8a1ceba59de4101cf77a14d6fb2d5" category="section-title">Miglioramento dell'email per problemi di architettura ottimale</block>
   <block id="954ae82c2d96e9bd8c7d4e143bf3c187" category="paragraph">Il nuovo design delle email fornisce maggiori dettagli e contesto sui problemi di configurazione rilevati da Workload Factory. L'email include il numero di risorse analizzate, quante presentano avvisi o problemi critici e quali sono questi problemi. L'email contiene anche un link alla dashboard well-architected di FSx for ONTAP, così puoi risolvere subito i problemi.</block>
   <block id="1854fdec65dd4a2dd839c666aba07186" category="section-title">Miglioramenti della dashboard Well-Architected</block>
@@ -280,4 +276,13 @@
   <block id="b38510edecee128bcf57a2052192d3fa" category="paragraph"><block ref="b38510edecee128bcf57a2052192d3fa" category="inline-image-macro-rx" type="image"></block></block>
   <block id="33d18edd919b0af815bbf108537020f0" category="paragraph"><block ref="33d18edd919b0af815bbf108537020f0" category="inline-image-macro-rx" type="image"></block></block>
   <block id="066f3a9431c48361a10c813b2b187f91" category="section-title">02 novembre 2026</block>
+  <block id="81a9f96e5c919c4cddd5e8baf33bc31f" category="doc">Modifica il titolo e la descrizione di una dashboard personalizzata</block>
+  <block id="e2c2437b93fb3b379ae799b9c5ec87b7" category="paragraph">Puoi modificare il titolo e la descrizione di una dashboard personalizzata dal catalogo delle dashboard o dalla vista dalla dashboard per mantenerli accurati man mano che la dashboard cambia. Entrambi i campi sono obbligatori e due dashboard possono avere lo stesso titolo.</block>
+  <block id="d030448981400ac2939566a8b11f10ec" category="inline-link-macro">Scopri come gestire dashboard personalizzate</block>
+  <block id="a0df1d3fd3bf97547f178fc3a2c15747" category="paragraph"><block ref="a0df1d3fd3bf97547f178fc3a2c15747" category="inline-link-macro-rx"></block></block>
+  <block id="e84199af3f0a22cf508c7275319c9d81" category="section-title">Associa più file system FSx for ONTAP a un collegamento</block>
+  <block id="9618a351b6032a7e1eee8e331d0dc5d5" category="paragraph">Ora puoi associare più file system FSx for ONTAP a un collegamento nuovo o esistente in un unico flusso di lavoro, invece di ripetere l'associazione per ogni file system. Puoi autenticare il collegamento inserendo le credenziali ONTAP per ogni file system oppure applicando le stesse credenziali a più file system.</block>
+  <block id="cdad6ce692e2082641da7e7892d7c476" category="inline-link-macro">Scopri come associare un collegamento ai file system FSx for ONTAP</block>
+  <block id="f2cb80592d2645e80d96ee47d68c03e3" category="paragraph"><block ref="f2cb80592d2645e80d96ee47d68c03e3" category="inline-link-macro-rx"></block></block>
+  <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">26 novembre 2026</block>
 </blocks>
