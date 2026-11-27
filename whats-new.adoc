@@ -96,6 +96,35 @@ link:https://docs.netapp.com/us-en/workload-setup-admin/create-link.html["Scopri
 
 
 
+[[eda-workloads]]
+=== Carichi di lavoro EDA
+
+
+
+==== Monitora i volumi per l'analisi AI automatica
+
+Puoi contrassegnare i volumi per l'analisi automatica dell'IA quando viene rilevato un problema di latenza. I risultati dell'analisi vengono salvati per 72 ore e inclusi nelle email di notifica, così puoi esaminare la causa senza dover eseguire l'analisi manualmente.
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["Scopri come analizzare i problemi di latenza"^].
+
+
+
+==== Spiegazioni più chiare delle cause principali nell'analisi dell'IA
+
+Utilizza l'analisi AI per ottenere una spiegazione più chiara di ciò che potrebbe aver causato un evento di latenza. L'analisi verifica la presenza di problemi relativi a FlexCache, ai pool di capacità e ai file system, nonché ai limiti di throughput e IOPS, all'utilizzo elevato degli SSD, alla saturazione in scrittura e ad altri volumi che utilizzano le stesse risorse.
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["Scopri come analizzare i problemi di latenza"^].
+
+
+
+==== I risultati dell'analisi della latenza restano disponibili per 72 ore
+
+I risultati dell'analisi della latenza sono ora disponibili nell'interfaccia per 72 ore anziché 24 ore, così puoi rivedere un'analisi precedente di un volume.
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["Scopri come analizzare i problemi di latenza"^].
+
+
+
 [[02-november-2026]]
 == 02 novembre 2026
 
